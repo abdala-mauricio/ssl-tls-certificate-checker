@@ -68,3 +68,9 @@ Informações obtidas:
 Projeto prático desenvolvido durante meus estudos em Tecnologia em Segurança Cibernética, com foco em programação Python, redes de computadores, protocolos de comunicação e segurança de conexões HTTPS.
 
 O desenvolvimento também permite praticar validação de dados, resolução DNS, conexões TCP, tratamento de exceções e análise de certificados digitais.
+
+## Demonstração
+
+Exemplo de relatório gerado pela ferramenta durante a análise de um certificado SSL/TLS.
+
+![Exemplo de relatório SSL/TLS](exemplo-relatorio.png)
